@@ -9,4 +9,4 @@ These commands will be certain administrative commands. For example, there will 
 # List of Commands
 You can get a list of commands in the program by using `System Call: Inspect Entire List` (once implemented). You could also use `System Call: Inspect <command>` to get info on one command. (You will also be able to just use `help`, but where's the fun in that?) This list will be updated with the program itself, so anything there will be available in the version you have.
 
-However, if it didn't get updated right, or is missing (as it will be during Alpha), a complete list of implemented features will be on this wiki.
+However, if it didn't get updated right, or is missing (as it will be during Alpha), a complete list of implemented features will be on [this wiki](https://github.com/LittleFox2024/Code-871/wiki/Command-List).
